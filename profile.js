@@ -2,12 +2,12 @@ window.PORTFOLIO = {
   "career": [
     {
       "company": "BNP Paribas",
-      "title": "Technology Manager",
+      "title": "Technology Manager ",
       "date": "Nov 2025 – Present",
       "location": "Mumbai",
       "bullets": [
         "Provide functional leadership across Observability, Robotics & API, Scheduling and Automation offerings, supporting approximately 5,000 infrastructure assets and 15,000–20,000 users. Coordinate infrastructure, cloud, application and security teams on service priorities.",
-        "Drive platform enhancements across OpenShift, Kubernetes, Apigee, Dynatrace and AutoSys. Incorporate user feedback and new features to improve service usability and operational efficiency.",
+        "Drive platform enhancements across OpenShift, Kubernetes, Apigee, Dynatrace, AutoSys and Control-M. Incorporate user feedback and new features to improve service usability and operational efficiency.",
         "Drive infrastructure rationalization, capacity management, obsolescence and vulnerability governance. Prioritize lifecycle remediation and identify opportunities to optimize utilization and reduce infrastructure costs.",
         "Lead monthly service reviews and ITSM change governance. Automate reporting using Excel Power Query and Jira snapshots to improve visibility of availability, patch compliance, remediation trends and inventory data quality.",
         "Developed LLM-enabled workflows for change-quality review, incident assessment and service reporting, using ServiceNow MCP and Python to retrieve evidence and generate recommendations subject to human review. Delivered three AI solutions across current initiatives.",
@@ -82,7 +82,7 @@ window.PORTFOLIO = {
     },
     {
       "company": "EDS / Mphasis, an HP Company",
-      "title": "Team Lead – Senior Systems Engineer",
+      "title": "Team Lead – Senior System Administrator",
       "date": "Jul 2007 – Aug 2012",
       "location": "Pune",
       "bullets": [
@@ -126,7 +126,7 @@ window.PORTFOLIO = {
       "title": "Self-service application hosting & deployment",
       "company": "EDS / Mphasis",
       "tag": "Platform",
-      "metric": "~98% faster turnaround",
+      "metric": "~98% less deployment time",
       "challenge": "Manual deployments took 6–8 hours and depended on administrators.",
       "role": "Independently designed, coded and deployed the solution.",
       "steps": [
@@ -148,7 +148,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Deployment turnaround fell to 10 minutes (97.2–97.9% reduction). Developers could promote code independently. STAR Award recognition.",
       "tech": "Batch, Shell, IIS, middleware, databases",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-01",
+      "explanations": [
+        "Customer teams needed a repeatable way to deploy without administrator queues.",
+        "Batch and Shell scripts implemented reusable provisioning and deployment logic.",
+        "Provision sites; configure hosting; connect middleware; integrate databases.",
+        "Controlled environment promotion separates development, testing and live deployment."
+      ]
     },
     {
       "title": "ColdFusion customer migration",
@@ -174,7 +181,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Migrated the customer application and integrated automated deployment.",
       "tech": "ColdFusion, web hosting, scripting",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-02",
+      "explanations": [
+        "A customer workload required migration.",
+        "Self-learning closed the missing specialist knowledge gap.",
+        "Hosting and dependencies were configured for the application.",
+        "Migration and automated deployments made the service supportable."
+      ]
     },
     {
       "title": "In-house engineering operating model",
@@ -200,7 +214,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Established in-house support and governance; broader capability subsequently grew beyond 40 members.",
       "tech": "ITIL, service ownership, talent development",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-03",
+      "explanations": [
+        "External support was the starting operating model.",
+        "Insourcing required knowledge transfer and an internal support model.",
+        "Engineering capability and governance were developed together.",
+        "The portfolio required consistent service ownership."
+      ]
     },
     {
       "title": "Programme recovery through Python automation",
@@ -225,7 +246,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Maintained delivery commitments without additional staffing; manual effort fell 80%.",
       "tech": "Python, managed file transfer, programme governance",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-04",
+      "explanations": [
+        "Staffing dropped from 50 to 30, making manual work a delivery constraint.",
+        "Six engineers under my leadership implemented Python-based self-service.",
+        "Standardizing configuration reduced repetitive engineering effort.",
+        "Freed capacity helped preserve delivery commitments."
+      ]
     },
     {
       "title": "Secure file transfer modernization",
@@ -250,7 +278,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Migrated 85,000+ FTP connections without customer impact.",
       "tech": "IBM Sterling File Gateway, SFTP, mainframe",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-05",
+      "explanations": [
+        "Batch files originated in mainframe and distributed systems.",
+        "Sterling provided a shared managed transfer platform.",
+        "SFTP addressed insecure FTP exposure.",
+        "Customer coordination protected continuity."
+      ]
     },
     {
       "title": "Enterprise content platforms to private cloud",
@@ -278,7 +313,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Migrated the four platforms to private cloud; retained lifecycle and service governance.",
       "tech": "ECM, private cloud, virtualization, vendor governance",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-06",
+      "explanations": [
+        "Four owned platforms required lifecycle modernization.",
+        "Roadmaps aligned application and infrastructure priorities.",
+        "Private cloud was the modernization destination.",
+        "Service governance continued after transition."
+      ]
     },
     {
       "title": "Capacity management application rehosting",
@@ -303,7 +345,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Avoided external migration expenditure; amount not supplied.",
       "tech": "BMC Optimize, cloud, capacity forecasting",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-07",
+      "explanations": [
+        "A customized capacity tool needed rehosting.",
+        "Technical assessment addressed missing vendor support.",
+        "Cloud rehosting avoided external migration expenditure.",
+        "The capacity service continued supporting planning."
+      ]
     },
     {
       "title": "Cloud-native delivery modernization",
@@ -329,7 +378,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "40% faster deployments and 20% improvement in operational efficiency.",
       "tech": "AWS, Kubernetes, Jenkins, Bitbucket, SonarQube, Nexus",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-08",
+      "explanations": [
+        "Source control supports repeatable delivery.",
+        "Jenkins coordinates build and quality checks.",
+        "Quality analysis and artifact storage support controlled releases.",
+        "Kubernetes rehosting improved deployment performance."
+      ]
     },
     {
       "title": "Payments service reliability",
@@ -356,7 +412,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Improved incident response times by 40%, reduced risk exposure by 35%, improved DR readiness by 70%.",
       "tech": "GCP, AppDynamics, Splunk, SRE, ISO 20022, CHAPS",
-      "status": "Delivered"
+      "status": "Delivered",
+      "id": "case-09",
+      "explanations": [
+        "Payments investigations required reliable application services.",
+        "Cloud and container modernization supported the delivery agenda.",
+        "Monitoring, remediation and recovery address complementary service risks.",
+        "ITSO accountability connects delivery with ongoing operational health."
+      ]
     },
     {
       "title": "AI-enabled change & incident governance",
@@ -382,7 +445,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Supports change-quality and incident assessment and reporting. Quantified savings not supplied.",
       "tech": "ServiceNow MCP, LLMs, Python",
-      "status": "Implemented workflows"
+      "status": "Implemented workflows",
+      "id": "case-10",
+      "explanations": [
+        "Operational records provide the evidence for review.",
+        "MCP exposes data retrieval tools to the model.",
+        "LLM assessment and Python reporting serve distinct functions.",
+        "People review recommendations; AI does not approve or execute changes."
+      ]
     },
     {
       "title": "AI-assisted observability",
@@ -407,7 +477,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Enabled natural-language observability investigations.",
       "tech": "Dynatrace, MCP, locally hosted LLM",
-      "status": "Implemented integration"
+      "status": "Implemented integration",
+      "id": "case-11",
+      "explanations": [
+        "An operational question initiates investigation.",
+        "The model selects a retrieval tool when needed.",
+        "Dynatrace MCP provides access to operational evidence.",
+        "Evidence supports human-led investigation."
+      ]
     },
     {
       "title": "EASE & automation maturity",
@@ -432,7 +509,14 @@ window.PORTFOLIO = {
       ],
       "outcome": "Structured transformation prioritization and benefits measurement; AI capacity management remains a POC.",
       "tech": "EASE, maturity assessment, AI governance",
-      "status": "Framework / ongoing"
+      "status": "Framework / ongoing",
+      "id": "case-12",
+      "explanations": [
+        "Establish current maturity and the problem.",
+        "Identify bottlenecks and improvement opportunities.",
+        "Prioritize proposals based on value and risk.",
+        "Execute approved changes with oversight and measure benefits."
+      ]
     }
   ]
 };

@@ -1,0 +1,180 @@
+SALIM JAMADAR
+
+ENTERPRISE AI & TECHNOLOGY TRANSFORMATION LEADER
+
+AI & Cloud Platform Management | DevOps | SRE & Engineering Automation
+
+Executive Profile
+
+Technology engineering leader with 20+ years across enterprise infrastructure, platform engineering and cloud delivery. Managed DevOps engineers at BNY Mellon, Principal, Barclays and HSBC; built reusable self-service capabilities and led cloud and container modernization. Current experience includes deployed AI solutions, LLM serving, MCP integration and governed automation. Combines engineering delivery, observability, security and reliability with talent development and measurable platform outcomes.
+
+Core Competencies
+
+AI platform enablement; LLM serving; Agentic AI; MCP integration; Cloud engineering; CI/CD; Kubernetes; Infrastructure as Code; Self-service automation; Observability; SRE; DevSecOps; Engineering metrics; Capacity management; People leadership; Platform lifecycle
+
+Selected Career Achievements
+
+BNY Mellon: led six engineers to deliver Python self-service file transfer automation, reducing manual effort by 80% and protecting programme commitments without additional staffing.
+
+Barclays and HSBC: achieved 40% faster deployments at Barclays; improved incident response times by 40%, reduced risk exposure by 35% and improved DR readiness by 70% at HSBC.
+
+BNY Mellon: delivered over $1.5M in annual savings through hardware/software consolidation and platform digitization; migrated 85,000+ FTP connections to secure file transfer without customer impact.
+
+BNY Mellon: owned FileNet, IBM CMOD, OpenText Actuate and RightFax roadmaps and private-cloud modernization; BNP Paribas: three AI solutions deployed.
+
+Professional Experience
+
+Technology Manager – CIB IT Tech
+
+BNP Paribas
+
+Nov 2025 – Present
+
+Provide functional leadership across Observability, Robotics, Scheduling and Automation services in an infrastructure estate of approximately 5,000 assets supporting 15,000–20,000 users. Coordinate infrastructure, cloud, application and security teams on service priorities and operational improvements.
+
+Drive obsolescence and vulnerability governance across operating systems, software, databases and middleware. Track ownership, remediation dates and Jira commitments; escalate risks and gaps through service governance forums.
+
+Lead monthly service reviews and change governance. Automate reporting using Excel Power Query and Jira snapshots, improving visibility of availability, patch compliance, remediation trends and inventory data quality.
+
+Professional Experience (continued)
+
+Technology Manager – CIB IT Tech (continued)
+
+BNP Paribas
+
+Nov 2025 – Present
+
+Delivered three AI solutions; developed LLM-enabled workflows for change-quality review, incident assessment and operational reporting. Use ServiceNow MCP and Python to retrieve evidence and support human-reviewed recommendations.
+
+Integrated Dynatrace MCP with locally hosted LLM capabilities for AI-assisted observability investigations. Experience includes Gemini, Gemma, vLLM, n8n and AI monitoring with Dynatrace and Arize AI.
+
+Apply EASE (Evaluate, Analyze, Suggest, Execute) to prioritize transformation opportunities and controlled execution. Contribute to shared AI capabilities, adoption and benefits measures; mentor Agentathon teams and contribute to an AI capacity management proof of concept.
+
+Delivery Manager
+
+UST Global
+
+Dec 2024 – Oct 2025
+
+Managed customer-facing cloud and DevOps migration delivery for a healthcare organization, coordinating engineering work and aligning implementation with HIPAA and GDPR requirements.
+
+Delivered a SaaS DevOps refresh using Azure DevOps, Jenkins, Docker and Kubernetes; worked with Tekton-based tooling during migration to Azure DevOps.
+
+IT Service Manager (IT Service Owner responsibilities)
+
+HSBC
+
+Feb 2024 – Oct 2024
+
+Owned service delivery and production support for Java/Pega payments investigation applications on Google Cloud. Managed DevOps team members and aligned engineering, business and SRE priorities with live-service commitments.
+
+Coordinated Agile planning, backlog priorities, capacity, dependencies and release readiness. Oversaw ISO 20022 and CHAPS payment modernization and GCP migration, including Docker and Kubernetes deployments.
+
+Improved incident response times by 40% through SRE practices and enhanced monitoring using Google Cloud Monitoring, Splunk and AppDynamics. Established SLI/SLO dashboards and coordinated payment failure investigations and corrective actions.
+
+Reduced risk exposure by 35% through automated vulnerability patching and strengthened disaster recovery readiness by 70% through recovery planning and process improvements. Governed incident, problem, change and operational readiness activities.
+
+Technical Delivery Manager
+
+Barclays
+
+Jun 2021 – Jan 2024
+
+Led Agile delivery, DevOps and release management for Java-based payments and settlements applications. Managed DevOps team members, sprint and backlog planning, cross-team dependencies, capacity and operational readiness.
+
+Configured CI/CD pipelines using Jenkins, Bitbucket, SonarQube and Nexus, integrating source control, build, code analysis and artifact management. Coordinated migrations, release risks, rollback planning and production transition.
+
+Designed AWS solutions using VPC, EC2, S3 and IAM from proof of concept to development. Led Kubernetes rehosting, achieving 40% faster deployments and a 20% improvement in operational efficiency.
+
+Partnered with engineering and run-the-bank teams to investigate payment failures and improve visibility through Splunk dashboards. Balanced modernization and release delivery with service reliability.
+
+Professional Experience (continued)
+
+Service Delivery Manager
+
+Principal Global Services
+
+Apr 2020 – May 2021
+
+Managed cross-functional middleware, DevOps, file transfer and mainframe application support teams, including DevOps engineers, across enterprise and Azure environments. Held end-to-end service delivery responsibilities.
+
+Partnered with business and engineering teams to align requirements, implement DevOps pipelines and resolve technical issues. Contributed to infrastructure optimization and vendor contract renegotiation, achieving cost savings.
+
+Assistant Vice President – Application & Infrastructure Delivery
+
+BNY Mellon | Pune / Chennai
+
+Aug 2012 – Mar 2020 | Manager – IT Infrastructure Engineering / IT Application Owner
+
+Delivered over $1.5M in annual savings through hardware and software consolidation and platform digitization. Contributed to vendor contract renegotiations, licence optimization and infrastructure efficiency.
+
+Recovered delivery capacity on the secure file transfer programme after staffing fell from 50 to 30. Rather than add resources, managed six engineers to design and deploy a Python-based self-service automation tool, reducing manual effort by 80% and maintaining delivery commitments.
+
+Migrated FileNet, CMOD, Actuate and RightFax to private cloud. Led hardware refresh, physical-to-virtual migrations, application upgrades, greenfield implementations and Solaris/AIX-to-Linux migrations, coordinating architecture, engineering and business readiness.
+
+Led end-to-end build of IBM Sterling File Gateway and migration of 85,000+ FTP connections to secure SFTP without customer impact. Coordinated mainframe batch flows, distributed systems and external customers to address security and compliance exposure.
+
+Established a seven-member team to insource vendor-managed application support. Built the support operating model, governance and engineering capability, expanding the team to 15 members and contributing to subsequent growth to 40+ members. Supported 30+ business-critical vendor and in-house applications, including trade and settlement platforms.
+
+Owned IBM FileNet, IBM Content Manager OnDemand (CMOD), OpenText Actuate and RightFax applications and infrastructure. Independently defined technology roadmaps, modernization priorities and lifecycle strategies, evaluated vendor products and coordinated licence renewals and upgrades.
+
+Managed the Infrastructure Capacity Management team and contributed to rehosting a customized BMC Optimize capacity application to cloud without external vendor or SME support. Coordinated capacity forecasting and service scalability requirements.
+
+Owned the application lifecycle from design and integration reviews through implementation, releases, onboarding and 24x7 production support. Coordinated Windows, Linux, UNIX, AIX, mainframe, VMware and Hyper-V infrastructure, middleware, networking, storage, databases, backup and Control-M batch scheduling.
+
+Professional Experience (continued)
+
+Application & Infrastructure Delivery (continued)
+
+BNY Mellon | Pune / Chennai
+
+Aug 2012 – Mar 2020
+
+Established ServiceNow ITIL processes for incident, problem, change, request and service-level management. Led major incident bridges, root-cause reviews and corrective actions; strengthened observability through Splunk, AppDynamics and digitized application and file transmission health dashboards.
+
+Governed application risk, audit readiness, security configuration remediation, access recertification, brokered authentication, secure code scanning and encryption. Planned and executed quarterly disaster recovery tests, coordinating recovery readiness across application and infrastructure teams.
+
+Managed hiring, performance reviews, coaching and career development, including DevOps team members. Partnered with teams across India, US, UK, Singapore, Japan and China; presented weekly, monthly and quarterly service dashboards, risks and delivery progress to stakeholders.
+
+Senior System Administrator / Team Lead
+
+EDS
+
+Jul 2007 – Aug 2012
+
+Led offshore Windows and UNIX/Linux web and middleware platform engineering, application onboarding and customer deployment consulting. Designed self-service deployment automation saving approximately four to five hours daily; progressed into team leadership.
+
+Senior System Administrator
+
+Computer Sciences Corporation (CSC)
+
+Aug 2006 – Aug 2007
+
+Administered Windows web hosting infrastructure, application deployments, patching and platform stability.
+
+Junior System Administrator
+
+Infosys
+
+Feb 2004 – Jun 2006
+
+Supported Microsoft data center servers, DNS, DHCP, WINS, configuration management and operating system automation.
+
+Head of Lab / Technical Trainer
+
+CMS Computer Institute
+
+Oct 2001 – Feb 2004
+
+Delivered hardware, networking, CCNA, MCSE, Red Hat Linux, Solaris and SQL Server training; managed technical lab infrastructure and hands-on learning environments.
+
+Technical Skills
+
+Cloud & platforms: AWS, Azure, GCP, private cloud, VMware, Hyper-V, Docker, Kubernetes, OpenShift. AI & automation: Gemini, Gemma, vLLM, MCP, Python, n8n, Langflow. Delivery & observability: Jenkins, Azure DevOps, Git, SonarQube, Nexus, Prometheus, Grafana, Dynatrace, Splunk, AppDynamics, ServiceNow, Jira, Confluence. Enterprise platforms: FileNet, CMOD, Actuate, RightFax, Sterling File Gateway, Control-M, BMC Optimize. Partial hands-on IaC: Terraform, Ansible, CloudFormation.
+
+Certifications & Education
+
+AWS Certified Solutions Architect – Associate; ITIL v3 Foundation; DevOps Certification (Cognixia); Microsoft Certified Systems Administrator; VMware Data Center Virtualization Associate.
+B.Sc. Mathematics | Mumbai University | May 2001
+
+Contact: https://www.linkedin.com/in/salimjamadar/
