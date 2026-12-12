@@ -1,4 +1,4 @@
-# Career Site v4
+# About Me
 Deploy all files and folders at the root of the GitHub Pages publishing branch. Keep .nojekyll. All links are relative.
 
 New: 12 individual case pages, clickable conceptual architecture stages, four role views, AI lab, interactive EASE and illustrative prioritization calculator, three draft leadership articles, four public printable resumes and downloadable text. Portrait and ten logos retained.
