@@ -1,29 +1,154 @@
-'use strict';
-const {career,cases}=window.PORTFOLIO;
-const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
-function paragraph(label,value){const p=make('p');p.append(make('strong','',label+': '),document.createTextNode(value));return p;}
-function diagram(steps){const el=make('div','diagram');el.setAttribute('aria-label','Conceptual solution flow');steps.forEach((nodes,i)=>{if(i)el.append(make('div','arrow','↓'));const stage=make('div','stage');nodes.forEach(t=>stage.append(make('div','node',t)));el.append(stage);});return el;}
-function render(tag){const root=document.getElementById('cases');root.replaceChildren();const selected=cases.filter(c=>tag==='All'||c.tag===tag);document.getElementById('count').textContent=`Showing ${selected.length} of ${cases.length} case studies`;selected.forEach(c=>{const card=make('article','case');card.append(make('div','meta',`${c.company} · ${c.tag} · ${c.status}`),make('h3','',c.title),make('div','metric',c.metric),diagram(c.steps),paragraph('Outcome',c.outcome));const details=make('details');details.append(make('summary','','Challenge, contribution & technologies'),paragraph('Challenge',c.challenge),paragraph('My role',c.role),paragraph('Technology',c.tech));const link=make("a","btn","Explore full case study →");link.href=`cases/${c.id}.html`;card.append(details,link);root.append(card);});}
-const filters=document.getElementById('filters');['All',...new Set(cases.map(c=>c.tag))].forEach(tag=>{const b=make('button','',tag);b.type='button';b.setAttribute('aria-pressed',String(tag==='All'));b.addEventListener('click',()=>{filters.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render(tag);});filters.append(b);});render('All');
-const employerLogos = {
-  'BNP Paribas': 'bnp', 'UST Global': 'ust', 'HSBC': 'hsbc',
-  'Barclays': 'barclays', 'Principal Global Services': 'principal',
-  'BNY Mellon': 'bny', 'EDS / Mphasis, an HP Company': 'mphasis',
-  'Computer Sciences Corporation (CSC)': 'csc', 'Infosys': 'infosys',
-  'CMS Computer Institute': 'cms'
-};
-career.forEach((r,i)=>{
-  const d=make('details'); d.open=i===0;
-  const s=make('summary','career-summary');
-  const tile=make('span','employer-logo');
-  const logo=make('img'); logo.src=`assets/logos/${employerLogos[r.company]}.png`;
-  logo.alt=''; logo.loading='lazy';
-  logo.addEventListener('error',()=>tile.replaceChildren(make('span','logo-fallback',r.company.slice(0,3).toUpperCase())));
-  tile.append(logo);
-  const info=make('span','career-info');
-  info.append(make('span','meta',r.date+(r.location?' · '+r.location:'')),make('span','career-title',r.title),make('span','meta',r.company));
-  const chevron=make('span','career-chevron','›'); chevron.setAttribute('aria-hidden','true');
-  s.append(tile,info,chevron);
-  const ul=make('ul'); r.bullets.forEach(b=>ul.append(make('li','',b)));
-  d.append(s,ul); document.getElementById('timeline').append(d);
-});
+"use strict";
+const one = selector=>document.querySelector(selector);
+const all = selector=>[...document.querySelectorAll(selector)];
+const url = new URL(location.href), params=url.searchParams;
+const home=one('#cards'), story=one('.story-page');
+const base=story?'../':'';
+const files={transformation:'Technology Transformation',platform:'Platform & Cloud Engineering',production:'Production Services & SRE',ai:'AI & Automation',product:'Technology Product Management',delivery:'Programme Delivery'};
+let role=Object.hasOwn(roles,params.get('work'))?params.get('work'):'featured';
+let mode=['cards','table'].includes(params.get('view'))?params.get('view'):role==='all'?'table':'cards';
+let query=(params.get('q')||'').slice(0,100);
+let cv=Object.hasOwn(files,params.get('cv'))?params.get('cv'):roles[role][2];
+const backFrom=params.get('origin');
+const menu=one('#menu');
+function setMenu(open){
+  menu.setAttribute('aria-expanded',open);
+  one('#navigation').classList.toggle('open',open);
+}
+menu.onclick=()=>setMenu(menu.getAttribute('aria-expanded')!=='true');
+document.addEventListener('click',e=>{if(!menu.contains(e.target))setMenu(false)});
+document.addEventListener('focusin',e=>{if(!e.target.closest('header'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){setMenu(false);menu.focus()}});
+function state(){
+  const s=new URLSearchParams({work:role,view:mode});
+  if(query)s.set('q',query);
+  if(cv!==roles[role][2])s.set('cv',cv);
+  return s;
+}
+function remember(){
+  const next=new URL(location.href);
+  next.search=state().toString();
+  try{history.replaceState(null,'',next)}catch{}
+}
+function updateCv(){
+  all('[data-resume]').forEach(a=>{
+    a.href=base+'resumes/'+cv+'.pdf';
+    a.download='Salim_Jamadar_'+files[cv].replace(/[^a-zA-Z]+/g,'_')+'.pdf';
+    a.title='Download '+files[cv]+' résumé';
+  });
+  if(home){
+    one('#cv').value=cv;
+    one('#readcv').href=one('#matching').href='resumes/'+cv+'.html?'+state();
+    one('#matching').textContent=files[cv]+' résumé';
+  }
+  all('#navigation a,.brand,#lab a,.story-body aside a,.subpage .pageintro a,.subpage .aitable a,.subpage .return a[href^="cases/"],.subpage .return a[href^="ease"]').forEach(a=>{
+    if(!a.dataset.link)a.dataset.link=a.getAttribute('href');
+    const [path,hash]=a.dataset.link.split('#');
+    if(path){
+      const [staticPath,custom]=path.split('?');
+      const newParams=state();
+      for(const [k,v] of new URLSearchParams(custom))newParams.set(k,v);
+      a.href=staticPath+'?'+newParams+(hash?'#'+hash:'');
+    }
+  });
+}
+function filename(id){return 'case-'+String(id).padStart(2,'0')+'.html'}
+function render(){
+  const cards=mode==='cards';
+  const ids=roles[role][1];
+  all('[data-work]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.work===role||(role==='delivery'&&el.dataset.work==='product')));
+  all('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.mode===mode));
+  one('#cards').hidden=!cards;
+  one('#catalogue').hidden=cards;
+  one('#search-box').hidden=role!=='all';
+  one('#all').textContent=role==='all'?'Back to featured cases':'View all 15 cases';
+  const rows=one('#catalogue tbody');
+  let count=0;
+  const wanted=query.trim().toLowerCase().split(/\s+/);
+  all('[data-id]').forEach(el=>el.hidden=true);
+  for(const id of ids){
+    const article=one('#case-'+id), row=one('tr[data-id="'+id+'"]');
+    const match=wanted.every(k=>(article.textContent+' '+row.textContent).toLowerCase().includes(k));
+    article.hidden=row.hidden=!match;
+    home.append(article);rows.append(row);
+    if(match)count++;
+  }
+  one('#count').textContent=count+' of 15 '+(count===1?'case':'cases');
+  one('#no-hits').hidden=!!count;
+  updateCv();
+}
+if(home){
+  for(const [key,label] of Object.entries(files))one('#cv').add(new Option(label,key));
+  one('#cv').onchange=e=>{cv=e.target.value;updateCv();remember()};
+  function pick(key){
+    role=key;query=one('#search').value='';
+    if(key!=='all')cv=roles[key][2];
+    if(key==='all')mode='table';
+    if(key==='featured')mode='cards';
+    render();remember();
+  }
+  all('[data-work]').forEach(b=>b.onclick=()=>pick(b.dataset.work));
+  all('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;render();remember()});
+  one('#all').onclick=()=>{pick(role==='all'?'featured':'all');one('#solutions').scrollIntoView();one('[data-work="'+role+'"]').focus({preventScroll:true})};
+  one('#search').maxLength=100;
+  one('#search').value=query;
+  one('#search').oninput=e=>{query=e.target.value;render();remember()};
+  one('#reset').onclick=()=>{query=one('#search').value='';render();remember();one('#search').focus()};
+  function jump(){
+    const aliases={'#impact':'solutions','#cornerstones':'solutions','#contact':'resumes','#expertise':'leadership'};
+    if(location.hash==='#calculator'||location.hash==='#ease'){location.replace('ease.html'+(location.hash==='#calculator'?'#calculator':''));return}
+    const target=document.getElementById(aliases[location.hash]||location.hash.slice(1));
+    if(target?.matches('details')){
+      target.open=true;
+      if(target.parentElement.closest('details'))target.parentElement.closest('details').open=true;
+      target.scrollIntoView();
+    } else if(aliases[location.hash])target.scrollIntoView();
+  }
+  addEventListener('hashchange',jump);
+  function travel(a){
+    if(!a)return;
+    const u=new URL(a.href);
+    const pos=state();
+    pos.set('y',Math.round(scrollY));
+    u.search=pos.toString();a.href=u.href;
+  }
+  for(const type of ['click','auxclick','contextmenu'])document.addEventListener(type,e=>travel(e.target.closest('a[href^="cases/"],.read,.metrics a:not([href^="#"])')),true);
+  render();
+  jump();
+  if(params.has('y')&&Number.isFinite(+params.get('y'))){
+    const y=Math.max(0,+params.get('y'));
+    addEventListener('load',async()=>{await document.fonts.ready;requestAnimationFrame(()=>{window.scrollTo(0,y);remember()})});
+  }
+  const sections=['home','solutions','lab','career','resumes'];
+  function mark(){
+    const active=sections.filter(k=>one('#'+k).getBoundingClientRect().top<=130).pop()||'home';
+    all('#navigation a').forEach((a,i)=>{
+      if(i===Math.min(3,sections.indexOf(active)))a.setAttribute('aria-current','location');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  document.addEventListener('scroll',mark,{passive:true});mark();
+}else{
+  updateCv();
+  if(story){
+    const id=Number(location.pathname.match(/case-(\d+)/)?.[1]), s=state();
+    if(params.has('y')&&Number.isFinite(+params.get('y')))s.set('y',params.get('y'));
+    const ids=roles[role][1].includes(id)&&!query?roles[role][1]:roles.all[1];
+    const n=ids.indexOf(id);
+    const back=one('.back');
+    back.href='../index.html?'+s+(s.has('y')?'':'#solutions');
+    back.textContent='Back to '+(role==='all'?'all cases':roles[role][0]+' cases');
+    if(['innovation','ease'].includes(backFrom)){
+      back.href='../'+backFrom+'.html?'+s;back.textContent=backFrom==='ease'?'Back to EASE':'Back to AI & Innovation';
+    }else if(!params.has('work')){
+      back.href='../index.html?work=all#solutions';back.textContent='All case studies';
+    }
+    all('.journey a').forEach((a,i)=>{
+      const next=ids[(n+(i?1:-1)+ids.length)%ids.length];
+      a.href=filename(next)+(params.has('work')?'?'+s:'');
+      a.lastChild.textContent=caseNames[next];
+    });
+    one('.print').onclick=()=>window.print();
+  }
+}
+document.documentElement.classList.add('ready');

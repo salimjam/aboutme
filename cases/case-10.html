@@ -1,1 +1,59 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI-enabled change &amp; incident governance | Salim Jamadar</title><link rel="stylesheet" href="../style.css"></head><body><header><nav><a class="brand" href="../index.html">SJ / PORTFOLIO</a><a href="../index.html#solutions">Back to portfolio</a></nav></header><main><section><div class="eyebrow">BNP Paribas · AI · Implemented workflows</div><h1>AI-enabled change &amp; incident governance</h1><p class="lead">Human-reviewed decisions</p><h2>Business challenge</h2><p>Manual operational evidence reviews and reporting consumed engineering effort.</p><h2>My contribution</h2><p>Developed LLM-enabled workflows with MCP and Python.</p><h2>Solution architecture</h2><p class="muted">Select any component to explore its purpose. Conceptual reconstruction, not a production topology.</p><div class="diagram"><div class="stage"><details class="node"><summary>ServiceNow evidence</summary><p>Operational records provide the evidence for review.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>MCP retrieval</summary><p>MCP exposes data retrieval tools to the model.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>LLM assessment</summary><p>LLM assessment and Python reporting serve distinct functions.</p></details><details class="node"><summary>Python reporting</summary><p>LLM assessment and Python reporting serve distinct functions.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>Human review &amp; recommendations</summary><p>People review recommendations; AI does not approve or execute changes.</p></details></div></div><h2>Business outcomes</h2><p>Supports change-quality and incident assessment and reporting. Quantified savings not supplied.</p><h2>Technology environment</h2><p>ServiceNow MCP, LLMs, Python</p><a class="btn" href="../index.html#solutions">All case studies</a></section></main><footer>Conceptual, sanitized career portfolio · Salim Jamadar</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Keeping people in control of AI reviews | Salim Jamadar</title>
+ <meta name="description" content="I used AI to flag gaps in change plans and incident records. Designated reviewers retained every approval decision."><meta name="theme-color" content="#091422"><meta property="og:title" content="Salim Jamadar | Keeping people in control of AI reviews"><meta property="og:image" content="https://salimjam.github.io/aboutme/assets/social-preview.jpg">
+ <link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../figures.css"><link rel="stylesheet" href="../style.css"><script defer src="../roles.js"></script><script defer src="../app.js"></script></head>
+ <body class="story-page"><a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><a class="brand" href="../index.html#home" aria-label="Salim Jamadar home"><b>SJ<span>.</span></b><span>Salim Jamadar</span></a>
+ <div id="navigation"><a href="../index.html#home" >Overview</a><a href="../index.html#solutions" aria-current="page">Case studies</a><a href="../innovation.html" >AI & Innovation</a><a href="../index.html#career" >Experience</a></div><a class="button navpdf" data-resume href="../resumes/transformation.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Download </span>Résumé</a><button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Navigation menu"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></nav></header><main class="wrap" id="main"><div class="return"><a class="text back" href="../index.html?work=all#solutions">All case studies</a><button class="text js print">Print brief</button></div>
+ <section class="story-opening"><div class="story-intro"><div class="byline">BNP Paribas<span>AI governance</span></div><h1>Keeping people in control of AI reviews</h1><p class="headline-result">Three implemented workflows</p><p>I used AI to flag gaps in change plans and incident records. Designated reviewers retained every approval decision.</p></div><figure class="visual v10">
+          <figcaption>AI-assisted review</figcaption>
+          <div class="v-plot">
+            <ol class="v-flow">
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M5 2h9l5 5v15H5zM14 2v6h5M8.5 12h7M8.5 16h5"></path></svg></span>ServiceNow
+              </li>
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M2 4h7v6H2zM15 14h7v6h-7zM9 7h9v4m-3-3 3 3 3-3M15 17H6v-4m-3 3 3-3 3 3"></path></svg></span>MCP
+              </li>
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"></path></svg></span>AI review
+              </li>
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M15 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0M6 20v-2a6 5 0 0 1 12 0v2M5 6a3 3 0 0 0 0 6M19 6a3 3 0 0 1 0 6M2 19v-2q0-2 3-2M22 19v-2q0-2-3-2"></path></svg></span>Reviewer
+              </li>
+            </ol>
+            <div class="v-rows">
+              <div>
+                <svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                  <path d="M16 9.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0M14.5 14.5L21 21"></path></svg><span>Missing rollback steps</span><i aria-hidden="true">→</i><b>Flag for review</b>
+              </div>
+              <div>
+                <svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                  <path d="M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM8 11l3 3 5-6"></path></svg><span>Approval decision</span><i aria-hidden="true">→</i><b>Human reviewer</b>
+              </div>
+            </div>
+          </div>
+        </figure></section>
+ <section class="story-body"><div class="story-text"><h2>Business risk</h2><p>Reviewers had to compare descriptions, implementation steps, rollback plans and incident closure notes across ServiceNow records. A missing rollback step could leave an important operational question unresolved.</p><h2>Where automation stops</h2><p>I connected ServiceNow through MCP and used a language model to flag omissions and inconsistencies. Python consolidates findings for service reviews. The workflow cannot approve or implement changes.</p><h2>A review in practice</h2><p>When the model flags an incomplete rollback plan, a reviewer checks the source record and decides whether to request a revision. This keeps the evidence and the decision with the person responsible for the change.</p><h2>What is measurable</h2><p>I implemented change assessment, incident quality checks and service reporting. I would assess adoption using review time, accepted findings and missed issues against a human-reviewed sample.</p></div><aside><h2>Supporting detail</h2><details>
+            <summary>Change plans</summary>
+            <p>
+              The model checks the link between the proposed change, its
+              implementation steps and the rollback plan.
+            </p>
+          </details><details>
+            <summary>Closed incidents</summary>
+            <p>
+              Reviewers use findings about incomplete or inconsistent incident
+              notes to assess record quality.
+            </p>
+          </details><details>
+            <summary>Service reviews</summary>
+            <p>
+              Python consolidates results into reports for operational review.
+              Approval remains with the designated reviewer.
+            </p>
+          </details><details><summary>Tools and practices</summary><p>
+            ServiceNow · Model Context Protocol (MCP) · Language models · Python
+          </p></details><a href="../innovation.html">View AI initiatives and controls</a></aside></section><nav class="journey" aria-label="Case navigation"><a href="case-09.html"><small>Previous case</small>Protecting payments across 55 countries</a><a href="case-05.html"><small>Next case</small>Moving customer transfers to SFTP</a></nav></main><footer><div class="wrap"><div>© Salim Jamadar <span> · Pune, India</span></div><small>Career outcomes are self-reported. Diagrams omit confidential details.</small><a class="ln" href="https://www.linkedin.com/in/salimjamadar/" target="_blank" rel="noopener"><b aria-hidden="true">in</b>LinkedIn</a></div></footer></body></html>

@@ -1,1 +1,49 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI-assisted observability | Salim Jamadar</title><link rel="stylesheet" href="../style.css"></head><body><header><nav><a class="brand" href="../index.html">SJ / PORTFOLIO</a><a href="../index.html#solutions">Back to portfolio</a></nav></header><main><section><div class="eyebrow">BNP Paribas · AI · Implemented integration</div><h1>AI-assisted observability</h1><p class="lead">Natural-language investigations</p><h2>Business challenge</h2><p>Operational telemetry investigation can require specialist tool interaction.</p><h2>My contribution</h2><p>Integrated Dynatrace MCP with locally hosted LLM capabilities.</p><h2>Solution architecture</h2><p class="muted">Select any component to explore its purpose. Conceptual reconstruction, not a production topology.</p><div class="diagram"><div class="stage"><details class="node"><summary>Operational question</summary><p>An operational question initiates investigation.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>LLM tool selection</summary><p>The model selects a retrieval tool when needed.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>Dynatrace MCP</summary><p>Dynatrace MCP provides access to operational evidence.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>Telemetry evidence &amp; human review</summary><p>Evidence supports human-led investigation.</p></details></div></div><h2>Business outcomes</h2><p>Enabled natural-language observability investigations.</p><h2>Technology environment</h2><p>Dynatrace, MCP, locally hosted LLM</p><a class="btn" href="../index.html#solutions">All case studies</a></section></main><footer>Conceptual, sanitized career portfolio · Salim Jamadar</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Investigating incidents with Dynatrace and AI | Salim Jamadar</title>
+ <meta name="description" content="I am connecting a local model to Dynatrace so engineers can ask questions and verify the answers against telemetry."><meta name="theme-color" content="#091422"><meta property="og:title" content="Salim Jamadar | Investigating incidents with Dynatrace and AI"><meta property="og:image" content="https://salimjam.github.io/aboutme/assets/social-preview.jpg">
+ <link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../figures.css"><link rel="stylesheet" href="../style.css"><script defer src="../roles.js"></script><script defer src="../app.js"></script></head>
+ <body class="story-page"><a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><a class="brand" href="../index.html#home" aria-label="Salim Jamadar home"><b>SJ<span>.</span></b><span>Salim Jamadar</span></a>
+ <div id="navigation"><a href="../index.html#home" >Overview</a><a href="../index.html#solutions" aria-current="page">Case studies</a><a href="../innovation.html" >AI & Innovation</a><a href="../index.html#career" >Experience</a></div><a class="button navpdf" data-resume href="../resumes/transformation.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Download </span>Résumé</a><button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Navigation menu"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></nav></header><main class="wrap" id="main"><div class="return"><a class="text back" href="../index.html?work=all#solutions">All case studies</a><button class="text js print">Print brief</button></div>
+ <section class="story-opening"><div class="story-intro"><div class="byline">BNP Paribas<span>Observability</span></div><h1>Investigating incidents with Dynatrace and AI</h1><p class="headline-result">Integration in progress</p><p>I am connecting a local model to Dynatrace so engineers can ask questions and verify the answers against telemetry.</p></div><figure class="visual v11">
+          <figcaption>Proposed investigation workflow</figcaption>
+          <div class="v-plot">
+            <ol class="v-flow">
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M5 18H3V3h18v15H10l-5 4zM9 8a3 3 0 1 1 5 2l-2 2m0 2.5h.1"></path></svg></span>Question
+              </li>
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"></path></svg></span>Local model
+              </li>
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M2 4h20v14H2zM8 21h8M12 18v3M5 11h3l2-4 3 8 2-4h4"></path></svg></span>Dynatrace
+              </li>
+              <li>
+                <span><svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                    <path d="M15 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0M6 20v-2a6 5 0 0 1 12 0v2M5 6a3 3 0 0 0 0 6M19 6a3 3 0 0 1 0 6M2 19v-2q0-2 3-2M22 19v-2q0-2-3-2"></path></svg></span>Engineer
+              </li>
+            </ol>
+            <div class="v-rows">
+              <div>
+                <svg aria-hidden="true" viewbox="0 0 24 24" focusable="false">
+                  <path d="M16 9.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0M14.5 14.5L21 21"></path></svg><span>Verification</span><i aria-hidden="true">→</i><b>Check telemetry</b>
+              </div>
+            </div>
+          </div>
+          <small>Integration is in progress. The diagram shows the intended
+            workflow.</small>
+        </figure></section>
+ <section class="story-body"><div class="story-text"><h2>Business need</h2><p>Operational investigations can require specialist knowledge of monitoring tools. The goal is to help engineers locate evidence while keeping the source visible.</p><h2>My approach</h2><p>The proposed workflow connects the language model to Dynatrace through MCP. An engineer asks a question, the model selects a retrieval tool, and the engineer inspects the telemetry.</p><h2>What I would validate</h2><p>I would validate the workflow by checking whether the returned telemetry supports the explanation. The integration is ongoing and has no reported production benefit yet.</p></div><aside><h2>Supporting detail</h2><details>
+            <summary>Illustrative question</summary>
+            <p>
+              An engineer might ask which services show a change in latency
+              during a particular period.
+            </p>
+          </details><details>
+            <summary>Evidence check</summary>
+            <p>
+              The engineer would check the source telemetry and time range
+              before relying on the explanation.
+            </p>
+          </details><details><summary>Tools and practices</summary><p>Dynatrace · MCP · Locally hosted language model</p></details><a href="../innovation.html">View AI initiatives and controls</a></aside></section><nav class="journey" aria-label="Case navigation"><a href="case-12.html"><small>Previous case</small>Prioritising automation with EASE</a><a href="case-14.html"><small>Next case</small>Redeploying capacity analysts</a></nav></main><footer><div class="wrap"><div>© Salim Jamadar <span> · Pune, India</span></div><small>Career outcomes are self-reported. Diagrams omit confidential details.</small><a class="ln" href="https://www.linkedin.com/in/salimjamadar/" target="_blank" rel="noopener"><b aria-hidden="true">in</b>LinkedIn</a></div></footer></body></html>

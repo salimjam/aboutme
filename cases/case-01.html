@@ -1,1 +1,51 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Self-service application hosting &amp; deployment | Salim Jamadar</title><link rel="stylesheet" href="../style.css"></head><body><header><nav><a class="brand" href="../index.html">SJ / PORTFOLIO</a><a href="../index.html#solutions">Back to portfolio</a></nav></header><main><section><div class="eyebrow">EDS / Mphasis · Platform · Delivered</div><h1>Self-service application hosting &amp; deployment</h1><p class="lead">~98% less deployment time</p><h2>Business challenge</h2><p>Manual deployments took 6–8 hours and depended on administrators.</p><h2>My contribution</h2><p>Independently designed, coded and deployed the solution.</p><h2>Solution architecture</h2><p class="muted">Select any component to explore its purpose. Conceptual reconstruction, not a production topology.</p><div class="diagram"><div class="stage"><details class="node"><summary>Customer &amp; developers</summary><p>Customer teams needed a repeatable way to deploy without administrator queues.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>Self-service automation • Batch / Shell</summary><p>Batch and Shell scripts implemented reusable provisioning and deployment logic.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>Website provisioning</summary><p>Provision sites; configure hosting; connect middleware; integrate databases.</p></details><details class="node"><summary>Web configuration</summary><p>Provision sites; configure hosting; connect middleware; integrate databases.</p></details><details class="node"><summary>Middleware integration</summary><p>Provision sites; configure hosting; connect middleware; integrate databases.</p></details><details class="node"><summary>Database integration</summary><p>Provision sites; configure hosting; connect middleware; integrate databases.</p></details></div><div class="arrow">↓</div><div class="stage"><details class="node"><summary>DEV → QA → PROD</summary><p>Controlled environment promotion separates development, testing and live deployment.</p></details></div></div><h2>Business outcomes</h2><p>Deployment turnaround fell to 10 minutes (97.2–97.9% reduction). Developers could promote code independently. STAR Award recognition.</p><h2>Technology environment</h2><p>Batch, Shell, IIS, middleware, databases</p><a class="btn" href="../index.html#solutions">All case studies</a></section></main><footer>Conceptual, sanitized career portfolio · Salim Jamadar</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Self-service deployments in 2007 | Salim Jamadar</title>
+ <meta name="description" content="I gave developers control of routine releases while keeping development, QA and production separate."><meta name="theme-color" content="#091422"><meta property="og:title" content="Salim Jamadar | Self-service deployments in 2007"><meta property="og:image" content="https://salimjam.github.io/aboutme/assets/social-preview.jpg">
+ <link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../figures.css"><link rel="stylesheet" href="../style.css"><script defer src="../roles.js"></script><script defer src="../app.js"></script></head>
+ <body class="story-page"><a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><a class="brand" href="../index.html#home" aria-label="Salim Jamadar home"><b>SJ<span>.</span></b><span>Salim Jamadar</span></a>
+ <div id="navigation"><a href="../index.html#home" >Overview</a><a href="../index.html#solutions" aria-current="page">Case studies</a><a href="../innovation.html" >AI & Innovation</a><a href="../index.html#career" >Experience</a></div><a class="button navpdf" data-resume href="../resumes/transformation.pdf" download><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Download </span>Résumé</a><button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Navigation menu"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></nav></header><main class="wrap" id="main"><div class="return"><a class="text back" href="../index.html?work=all#solutions">All case studies</a><button class="text js print">Print brief</button></div>
+ <section class="story-opening"><div class="story-intro"><div class="byline">EDS / Mphasis<span>Developer productivity</span></div><h1>Self-service deployments in 2007</h1><p class="headline-result">6–8 hours to 10 minutes</p><p>I gave developers control of routine releases while keeping development, QA and production separate.</p></div><figure class="deploy-graphic">
+          <figcaption>Deployment turnaround</figcaption>
+          <div class="time-row">
+            <span>Manual deployment</span><b>6–8 hours</b>
+          </div>
+          <div aria-hidden="true" class="time-track manual-time"></div>
+          <div class="time-row">
+            <span>Self-service deployment</span><b>10 minutes</b>
+          </div>
+          <div aria-hidden="true" class="time-track auto-time"></div>
+          <div aria-hidden="true" class="time-axis">
+            <span>0</span><span>2 h</span><span>4 h</span><span>6 h</span><span>8 h</span>
+          </div>
+          <div aria-label="Code promotion stages" class="release-path">
+            <span><svg aria-hidden="true" viewbox="0 0 24 24">
+                <path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"></path></svg>Development</span>
+            <i aria-hidden="true">→</i>
+            <span><svg aria-hidden="true" viewbox="0 0 24 24">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M8 12l3 3 5-6"></path></svg>QA</span>
+            <i aria-hidden="true">→</i>
+            <span><svg aria-hidden="true" viewbox="0 0 24 24">
+                <rect height="7" rx="2" width="18" x="3" y="3"></rect>
+                <rect height="7" rx="2" width="18" x="3" y="14"></rect>
+                <path d="M7 6.5h1M7 17.5h1"></path></svg>Production</span>
+          </div>
+        </figure></section>
+ <section class="story-body"><div class="story-text"><h2>Business need</h2><p>Manual website provisioning and code promotion took most of a working day. Developers relied on administrators to carry releases through the environments.</p><h2>My approach</h2><p>I built the self-service platform in 2007 with Batch and Shell scripts. It handled website provisioning, web configuration, middleware and database connections, and code promotion.</p><h2>Outcome</h2><p>Developers gained control of routine deployments while the workflow kept development, QA and production separate.</p></div><aside><h2>Supporting detail</h2><details>
+            <summary>Website provisioning</summary>
+            <p>
+              The scripts created a site in the selected environment and applied
+              its web configuration.
+            </p>
+          </details><details>
+            <summary>Integration</summary>
+            <p>
+              The workflow connected the application to middleware and
+              configured its database integration.
+            </p>
+          </details><details>
+            <summary>Promotion</summary>
+            <p>
+              Developers moved code from development through QA and then into
+              production.
+            </p>
+          </details><details><summary>Tools and practices</summary><p>Batch · Shell · IIS · Middleware · Databases</p></details></aside></section><nav class="journey" aria-label="Case navigation"><a href="case-07.html"><small>Previous case</small>Moving capacity planning to the cloud</a><a href="case-02.html"><small>Next case</small>Moving a ColdFusion application</a></nav></main><footer><div class="wrap"><div>© Salim Jamadar <span> · Pune, India</span></div><small>Career outcomes are self-reported. Diagrams omit confidential details.</small><a class="ln" href="https://www.linkedin.com/in/salimjamadar/" target="_blank" rel="noopener"><b aria-hidden="true">in</b>LinkedIn</a></div></footer></body></html>
