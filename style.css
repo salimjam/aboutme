@@ -326,3 +326,16 @@ header,footer,.return,.journey,.story-page aside,.actions,.skip{display:none!imp
 @media(min-width:561px) and (max-width:760px){
  .portrait{height:204px}
 }
+/* Portfolio 8.1 */
+.hero-copy h2{max-width:22em}
+#bnp .bnp-actions{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0 0 18px 110px}
+.skills .earned{font-size:.88rem;color:var(--accent);padding-bottom:6px}
+.skills ul{padding-left:19px}
+.skills li::marker,.review-flow li::marker{color:var(--accent)}
+.review-flow{padding-left:23px;color:var(--muted)}
+.review-flow b{display:block;color:var(--blue)}
+.review-flow li+li{margin-top:16px}
+#bnp .career-info .meta:last-child{line-height:1.2}
+@media(max-width:760px){#bnp .bnp-actions{margin-left:0}}
+@media(max-width:560px){.hero-copy h2{max-width:68%}.hero-copy h2 br{display:none}}
+@media print{html{color-scheme:light}.story-body h2+ p{line-height:1.35}.story-page .story-text p+h2{margin-top:14px}}

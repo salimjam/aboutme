@@ -6,33 +6,35 @@ Pune, India · linkedin.com/in/salimjamadar · salimjam.github.io/aboutme/
 
 Executive profile
 
-Technology leader with 20+ years in engineering and production operations. At BNP Paribas, I develop AI-assisted workflows for banking operations and lead change governance. I combine practical automation experience with service ownership, engineering team development and technology risk management.
+I bring 20+ years in technology to AI engineering for banking operations. Over 12 months at BNP Paribas, I moved from conversational AI to MCP integration, n8n orchestration and reusable skills. My work spans five initiatives in regular use, two proofs of concept and one integration in progress.
 
-AI governance • ServiceNow MCP • Process automation • Operational risk
+Generative AI, Enterprise LLMs, Langflow, MCP, ServiceNow, Python, n8n, Prompt Engineering, Agentic AI, Skill-based Architecture, HTML Dashboards
 
 Selected results
 
-• Implemented three workflows for change reviews, incident checks and service reporting. Human reviewers retain approval authority.
+• Built a CIO change dashboard with AI summaries, quality scores and risk flags. Reviewers retain approval authority.
 
-• Automated generation of two monthly CIO risk decks in about 10 minutes after Jira export, before final review.
+• Connected an enterprise LLM to ServiceNow through MCP to flag gaps in implementation and rollback plans.
 
-• Led six engineers at BNY Mellon who cut manual file transfer setup effort by 80% while the programme met its deadline.
+• Led six engineers at BNY Mellon who cut manual file transfer setup effort by 80% and protected the delivery date.
 
 Professional experience
 
-BNP Paribas | Technology Manager
+BNP Paribas India Solutions | Technology Manager
 
 Nov 2025 – Present
 
-• Lead observability, robotics, API, scheduling and automation offerings across a portfolio of about 5,000 infrastructure assets and 15,000–20,000 users.
+• Lead platform services for about 5,000 infrastructure assets and 15,000–20,000 users. Oversee service reviews, patch compliance, lifecycle risk and change governance.
 
-• Developed EASE and an automation maturity scorecard to compare opportunities. Mentor hackathon teams and contribute to capacity forecasting and AI-assisted observability initiatives.
+• Advanced AI adoption across IT operations, strengthening change governance, service assurance and infrastructure optimisation while enabling more informed executive decision-making.
 
-• Automated two monthly CIO risk presentations using Python, cutting reported preparation effort by over 95%. Script runtime is about 10 minutes, excluding manual Jira export and final review.
+• Transformed technology risk reporting through automation, reducing manual preparation effort by over 95% and accelerating CIO-level visibility into vulnerabilities and technology obsolescence.
 
-• Developed three AI workflows for change assessment, incident review and service reporting using ServiceNow MCP, language models and Python. Reviewers retain decision authority.
+• Developed AI checks for SLA compliance and resolution quality. Application managers use quarterly and half-yearly reviews to identify recurring incidents.
 
-• Lead monthly service reviews and change governance. Coordinate capacity planning, patch compliance and lifecycle remediation with security, infrastructure and application teams.
+• Orchestrated workflows in n8n and turned a single prompt into reusable skills. Integration with Dynatrace through MCP is in progress.
+
+• Built an Agentathon post-incident report prototype in Langflow and Python. Mentored an Innoversite proof of concept for trade and payment settlement.
 
 UST Global | Delivery Manager
 
@@ -82,7 +84,7 @@ Aug 2012 – Mar 2020
 
 • Automated capacity data extraction across Linux and Windows. Reassigned all four employees to vendor application support as the reported capacity allocation fell from 4 FTEs to 1.
 
-• Grew the in-house engineering and production support team from 7 to 15 and then to 50+ direct reports supporting 30+ critical applications. Team leads coordinated daily work while I led hiring, performance reviews and career development.
+• Built an in-house organisation of 50+ engineers supporting 30+ critical applications. I led through team leads and remained accountable for hiring, performance reviews and career development.
 
 • Led a two-year migration of 85,000+ FTP connections to IBM Sterling File Gateway using SFTP, coordinating mainframe teams and external customers without service disruption.
 
@@ -108,4 +110,4 @@ CMS Computer Institute | Head of Lab / Technical Trainer | Oct 2001 – Feb 2004
 
 Education and credentials
 
-B.Sc. Mathematics, Mumbai University (2001). Technical Diploma in Computer Engineering, CMS (2000). Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps and VMware Data Center Virtualization Associate.
+B.Sc. in Mathematics, University of Mumbai. Technical Diploma in Computer Engineering, CMS. Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps, VMware Data Center Virtualization Associate and Microsoft Certified Systems Engineer (MCSE).

@@ -6,7 +6,7 @@ Pune, India · linkedin.com/in/salimjamadar · salimjam.github.io/aboutme/
 
 Executive profile
 
-Technical product and service owner with 20+ years in technology. At BNY Mellon, I managed 50+ direct reports and owned roadmaps for four enterprise platforms. At BNP Paribas, I translate feedback into improvements for services supporting 15,000–20,000 users.
+Technical product and service owner with 20+ years in technology. At BNY Mellon, I led 50+ engineers through team leads and owned roadmaps for four enterprise platforms. At BNP Paribas, I translate feedback into improvements for services supporting 15,000–20,000 users.
 
 Platform roadmaps • Lifecycle management • Service acceptance • Vendor management
 
@@ -20,17 +20,21 @@ Selected results
 
 Professional experience
 
-BNP Paribas | Technology Manager
+BNP Paribas India Solutions | Technology Manager
 
 Nov 2025 – Present
 
-• Translate user feedback into improvements for platforms running on Kubernetes and OpenShift, including Apigee, Dynatrace and AutoSys.
+• Lead platform services for about 5,000 infrastructure assets and 15,000–20,000 users. Oversee service reviews, patch compliance, lifecycle risk and change governance.
 
-• Automated two monthly CIO risk presentations using Python, cutting reported preparation effort by over 95%. Script runtime is about 10 minutes, excluding manual Jira export and final review.
+• Translate user feedback into improvements for Apigee, Dynatrace and AutoSys across Kubernetes and OpenShift.
 
-• Lead monthly service reviews and change governance. Coordinate capacity planning, patch compliance and lifecycle remediation with security, infrastructure and application teams.
+• Advanced AI adoption across IT operations, strengthening change governance, service assurance and infrastructure optimisation while enabling more informed executive decision-making.
 
-• Developed three AI workflows for change assessment, incident review and service reporting using ServiceNow MCP, language models and Python. Reviewers retain decision authority.
+• Transformed technology risk reporting through automation, reducing manual preparation effort by over 95% and accelerating CIO-level visibility into vulnerabilities and technology obsolescence.
+
+• Developed EASE and an automation scorecard to prioritise work by business value, feasibility and risk.
+
+• Connected ServiceNow to an enterprise LLM through MCP. My CIO dashboard highlights change risks and gaps in rollback plans for human review.
 
 UST Global | Delivery Manager
 
@@ -84,7 +88,7 @@ Aug 2012 – Mar 2020
 
 • Led six engineers who automated file transfer setup. Cut manual effort by 80% and met the programme deadline as staffing fell from 50 to 30.
 
-• Grew the in-house engineering and production support team from 7 to 15 and then to 50+ direct reports supporting 30+ critical applications. Team leads coordinated daily work while I led hiring, performance reviews and career development.
+• Built an in-house organisation of 50+ engineers supporting 30+ critical applications. I led through team leads and remained accountable for hiring, performance reviews and career development.
 
 • Delivered $1.5M+ in annual savings across infrastructure consolidation, license optimization and digitization initiatives.
 
@@ -106,4 +110,4 @@ CMS Computer Institute | Head of Lab / Technical Trainer | Oct 2001 – Feb 2004
 
 Education and credentials
 
-B.Sc. Mathematics, Mumbai University (2001). Technical Diploma in Computer Engineering, CMS (2000). Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps and VMware Data Center Virtualization Associate.
+B.Sc. in Mathematics, University of Mumbai. Technical Diploma in Computer Engineering, CMS. Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps, VMware Data Center Virtualization Associate and Microsoft Certified Systems Engineer (MCSE).

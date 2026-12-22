@@ -6,7 +6,7 @@ Pune, India · linkedin.com/in/salimjamadar · salimjam.github.io/aboutme/
 
 Executive profile
 
-Technology leader with 20+ years in engineering and operations. At BNY Mellon, I brought application support in-house and grew the team to 50+ direct reports. At BNP Paribas, I lead platform services and automate risk reporting.
+Technology leader with 20+ years in engineering and operations. I brought application support in-house at BNY Mellon and led 50+ engineers through team leads. At BNP Paribas, I lead platform services and apply AI to change governance, incident review and capacity reporting.
 
 Operating model design • Platform modernization • Service governance • AI adoption
 
@@ -20,17 +20,21 @@ Selected results
 
 Professional experience
 
-BNP Paribas | Technology Manager
+BNP Paribas India Solutions | Technology Manager
 
 Nov 2025 – Present
 
-• Lead observability, robotics, API, scheduling and automation offerings across a portfolio of about 5,000 infrastructure assets and 15,000–20,000 users.
+• Lead platform services for about 5,000 infrastructure assets and 15,000–20,000 users. Oversee service reviews, patch compliance, lifecycle risk and change governance.
 
-• Automated two monthly CIO risk presentations using Python, cutting reported preparation effort by over 95%. Script runtime is about 10 minutes, excluding manual Jira export and final review.
+• Advanced AI adoption across IT operations, strengthening change governance, service assurance and infrastructure optimisation while enabling more informed executive decision-making.
 
-• Developed three AI workflows for change assessment, incident review and service reporting using ServiceNow MCP, language models and Python. Reviewers retain decision authority.
+• Transformed technology risk reporting through automation, reducing manual preparation effort by over 95% and accelerating CIO-level visibility into vulnerabilities and technology obsolescence.
 
-• Lead monthly service reviews and change governance. Coordinate capacity planning, patch compliance and lifecycle remediation with security, infrastructure and application teams.
+• Five of eight AI initiatives are in regular use across change reviews, incident management and capacity reporting. Two are proofs of concept and the Dynatrace integration is in progress.
+
+• Connected ServiceNow to an enterprise LLM through MCP. My CIO dashboard highlights change risks and gaps in rollback plans for human review.
+
+• Built an Agentathon post-incident report prototype in Langflow and Python. Mentored an Innoversite proof of concept for trade and payment settlement.
 
 UST Global | Delivery Manager
 
@@ -80,7 +84,7 @@ Aug 2012 – Mar 2020
 
 • Automated capacity data extraction across Linux and Windows. Reassigned all four employees to vendor application support as the reported capacity allocation fell from 4 FTEs to 1.
 
-• Grew the in-house engineering and production support team from 7 to 15 and then to 50+ direct reports supporting 30+ critical applications. Team leads coordinated daily work while I led hiring, performance reviews and career development.
+• Built an in-house organisation of 50+ engineers supporting 30+ critical applications. I led through team leads and remained accountable for hiring, performance reviews and career development.
 
 • Led a two-year migration of 85,000+ FTP connections to IBM Sterling File Gateway using SFTP, coordinating mainframe teams and external customers without service disruption.
 
@@ -106,4 +110,4 @@ CMS Computer Institute | Head of Lab / Technical Trainer | Oct 2001 – Feb 2004
 
 Education and credentials
 
-B.Sc. Mathematics, Mumbai University (2001). Technical Diploma in Computer Engineering, CMS (2000). Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps and VMware Data Center Virtualization Associate.
+B.Sc. in Mathematics, University of Mumbai. Technical Diploma in Computer Engineering, CMS. Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps, VMware Data Center Virtualization Associate and Microsoft Certified Systems Engineer (MCSE).

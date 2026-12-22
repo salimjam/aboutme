@@ -6,13 +6,13 @@ Pune, India · linkedin.com/in/salimjamadar · salimjam.github.io/aboutme/
 
 Executive profile
 
-Platform engineering leader with 20+ years in technology. I managed 50+ direct reports at BNY Mellon and led payments migrations on Google Kubernetes Engine and Amazon EKS at HSBC and Barclays. At BNP Paribas, I develop AI workflows for production teams.
+Platform engineering leader with 20+ years in technology. I led 50+ engineers through team leads at BNY Mellon and led payments migrations on Google Kubernetes Engine and Amazon EKS at HSBC and Barclays. At BNP Paribas, I develop AI workflows for production teams.
 
 AI for IT operations • Cloud platforms • Site reliability engineering • CI/CD
 
 Selected results
 
-• Reduced deployment time from 6–8 hours to 10 minutes with a self-service platform at EDS.
+• Led the move to Amazon EKS at Barclays, improving payments deployment speed by 40%.
 
 • Improved incident response times by 40% for HSBC payments applications supporting 55 countries.
 
@@ -20,17 +20,21 @@ Selected results
 
 Professional experience
 
-BNP Paribas | Technology Manager
+BNP Paribas India Solutions | Technology Manager
 
 Nov 2025 – Present
 
-• Lead observability, robotics, API, scheduling and automation offerings across a portfolio of about 5,000 infrastructure assets and 15,000–20,000 users.
+• Lead platform services for about 5,000 infrastructure assets and 15,000–20,000 users. Oversee service reviews, patch compliance, lifecycle risk and change governance.
 
-• Developed three AI workflows for change assessment, incident review and service reporting using ServiceNow MCP, language models and Python. Reviewers retain decision authority.
+• Translate user feedback into improvements for Apigee, Dynatrace and AutoSys across Kubernetes and OpenShift.
 
-• Automated two monthly CIO risk presentations using Python, cutting reported preparation effort by over 95%. Script runtime is about 10 minutes, excluding manual Jira export and final review.
+• Advanced AI adoption across IT operations, strengthening change governance, service assurance and infrastructure optimisation while enabling more informed executive decision-making.
 
-• Translate user feedback into improvements for platforms running on Kubernetes and OpenShift, including Apigee, Dynatrace and AutoSys.
+• Transformed technology risk reporting through automation, reducing manual preparation effort by over 95% and accelerating CIO-level visibility into vulnerabilities and technology obsolescence.
+
+• Orchestrated workflows in n8n and turned a single prompt into reusable skills. Integration with Dynatrace through MCP is in progress.
+
+• Connected ServiceNow to an enterprise LLM through MCP. My CIO dashboard highlights change risks and gaps in rollback plans for human review.
 
 UST Global | Delivery Manager
 
@@ -84,7 +88,7 @@ Aug 2012 – Mar 2020
 
 • Owned roadmaps, private cloud migrations and 24/7 operations for FileNet, CMOD, Actuate and RightFax. Managed vendor renewals and quarterly disaster recovery tests.
 
-• Grew the in-house engineering and production support team from 7 to 15 and then to 50+ direct reports supporting 30+ critical applications. Team leads coordinated daily work while I led hiring, performance reviews and career development.
+• Built an in-house organisation of 50+ engineers supporting 30+ critical applications. I led through team leads and remained accountable for hiring, performance reviews and career development.
 
 • Delivered $1.5M+ in annual savings across infrastructure consolidation, license optimization and digitization initiatives.
 
@@ -106,4 +110,4 @@ CMS Computer Institute | Head of Lab / Technical Trainer | Oct 2001 – Feb 2004
 
 Education and credentials
 
-B.Sc. Mathematics, Mumbai University (2001). Technical Diploma in Computer Engineering, CMS (2000). Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps and VMware Data Center Virtualization Associate.
+B.Sc. in Mathematics, University of Mumbai. Technical Diploma in Computer Engineering, CMS. Previously earned credentials include AWS Associate, ITIL v3 Foundation, Cognixia DevOps, VMware Data Center Virtualization Associate and Microsoft Certified Systems Engineer (MCSE).
